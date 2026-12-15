@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=999999&color=F8FAFC&center=true&vCenter=true&width=720&height=68&lines=Gowthaman+M" alt="Gowthaman M" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=42&pause=999999&color=F8FAFC&center=true&vCenter=true&width=720&height=68&lines=Gowthaman+M" alt="Gowthaman M" />
 </a>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Computer+Science+Undergrad+%7C+Software+Developer;Full-Stack+%7C+AI%2FML+%7C+Blockchain;800%2B+LeetCode+problems+solved+(Peak+1852);Building+practical+software+that+solves+real+problems" alt="Typing animation in Fira Code" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=16&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&height=34&lines=Computer+Science+Undergrad+%7C+Software+Developer;Full-Stack+%E2%80%A2+Applied+AI%2FML+%E2%80%A2+Blockchain;800%2B+LeetCode+Problems+Solved+%7C+Peak+Rating+1852;Engineering+Practical+Systems+That+Solve+Real+Problems" alt="Subtitle" />
 </a>
 
 <br />
@@ -14,26 +14,26 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://github.com/Gowthamancit">
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://leetcode.com/u/GOWTHAMAN-23/">
-  <img src="https://img.shields.io/badge/LeetCode-1E293B?style=for-the-badge&logo=leetcode&logoColor=F59E0B" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0F172A" alt="LeetCode" />
 </a>
 <a href="mailto:gowthamanm012@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0F2027?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=Gowthamancit&label=Profile%20Views&color=0284C7&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Gowthamancit&label=PROFILE%20VIEWS&color=0284C7&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-## `01 // About Me`
+## About Me
 
-I am a Computer Science undergraduate at **Chennai Institute of Technology**, interested in building practical software systems across full-stack development, AI/ML, and decentralized applications. I enjoy taking real-world problems and turning them into structured, reliable solutions — from compliance and risk management platforms to healthcare applications and blockchain-based systems.
+Computer Science undergraduate at **Chennai Institute of Technology**, focused on engineering reliable software across full-stack systems, applied AI/ML, and decentralized applications—turning complex real-world problems into scalable products.
 
 ```yaml
 education:  "B.E. Computer Science — CGPA: 8.10 / 10"
@@ -45,128 +45,116 @@ interests:  ["Software Engineering", "Backend Systems", "Applied AI"]
 
 ---
 
-## `02 // Experience`
+## Experience
 
-### **Software Engineer Intern** — `SmartX Technologies`
-`April 2026 – June 2026`
-* Contributed to a cloud-based Governance, Risk & Compliance (GRC) platform for compliance management, risk assessment, and audit workflows.
-* Developed Third-Party Risk Management (TPRM) questionnaire handling with Extractive NLP recommendations and human-in-the-loop validation.
-* Implemented data-driven workflow logic across dashboards, compliance frameworks, evidence management, and audits.
+### **Software Engineer Intern** · SmartX Technologies *(Apr 2026 – Jun 2026)*
+- Built cloud **Governance, Risk & Compliance (GRC)** workflows for risk assessment, evidence tracking, and audits.
+- Engineered an **Extractive NLP** recommendation pipeline with human-in-the-loop validation for TPRM questionnaires.
 
-### **Front-end Developer Intern** — `Zero2Site Startup`
-`May 2025 – June 2025`
-* Built responsive and reusable UI components using React.js and Tailwind CSS.
-* Followed component-based architecture to improve maintainability and consistency.
-* Focused on cross-device compatibility and frontend performance optimization.
+### **Front-End Developer Intern** · Zero2Site Startup *(May 2025 – Jun 2025)*
+- Developed modular, responsive UI component libraries using **React.js** and **Tailwind CSS**.
+- Improved cross-device compatibility and frontend render performance through component-based architecture.
 
 ---
 
-## `03 // Featured Projects`
+## Featured Projects
 
 | Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
-| **`JeevanSetu`** | AI-powered Thalassemia care platform designed to support predictive blood transfusion planning and HLA-based donor matching. Integrates location-based matching, AI analytics, NLP, and OCR to support proactive patient care. | `React.js` `PostgreSQL` `TensorFlow Lite` `Tailwind CSS` `REST APIs` |
-| **`CoopLink`** | Egg supply chain management mobile application connecting farmers, distributors, and retailers to improve transparency and information flow through real-time data synchronization. | `React Native` `Firebase Authentication` `Firestore` `Tailwind CSS` |
-| **`ClaimChain`** | Decentralized land registry platform designed to improve ownership transparency and prevent property fraud through smart contracts and wallet-based authentication. Uses H3 geospatial indexing to represent land parcels. | `TypeScript` `Solidity` `Smart Contracts` `Wallet Authentication` `H3` |
-| **`Vanguard Flow`** | Decentralized supply chain finance platform enabling funding of verified invoices through NFT tokenization, smart contracts, and immutable document storage. | `TypeScript` `Solidity` `Shardeum` `Arweave` `NFTs` |
+| **JeevanSetu** | AI Thalassemia care platform for predictive transfusion scheduling and HLA donor matching via geo-AI, NLP, and OCR. | React.js · PostgreSQL · TFLite · Tailwind CSS |
+| **CoopLink** | Egg supply chain mobile app linking farmers, distributors, and retailers with real-time inventory sync. | React Native · Firebase Auth · Firestore · Tailwind CSS |
+| **ClaimChain** | Fraud-proof decentralized land registry using smart contracts, wallet auth, and H3 geospatial parcel indexing. | TypeScript · Solidity · Smart Contracts · H3 |
+| **Vanguard Flow** | DeFi supply chain finance platform enabling invoice funding via NFT tokenization and immutable storage. | TypeScript · Solidity · Shardeum · Arweave · NFTs |
 
 ---
 
-## `04 // Tech Stack`
+## Tech Stack
 
 <div align="center">
 
-`Programming Languages`
-<br />
-<img src="https://skillicons.dev/icons?i=cpp,python,java,c,js,ts&theme=dark" alt="Programming Languages" />
+**Languages & Web**  
+<img src="https://skillicons.dev/icons?i=cpp,python,java,c,js,ts,html,css&perline=8&theme=dark" height="38" alt="Languages and Web" />
 
 <br /><br />
 
-`Frontend Development`
-<br />
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="Frontend Development" />
+**Frameworks & Databases**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,spring,fastapi,postgres&perline=8&theme=dark" height="38" alt="Frameworks and Databases" />
 
 <br /><br />
 
-`Backend & Databases`
-<br />
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mysql,mongodb,postgres,firebase&theme=dark" alt="Backend and Databases" />
+**Cloud, AI/ML & DevOps**  
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,tensorflow,pytorch,sklearn,git,docker&perline=8&theme=dark" height="38" alt="Cloud, AI/ML and DevOps" />
 
 <br /><br />
 
-`AI / Machine Learning`
-<br />
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI and Machine Learning" />
-
-<br /><br />
-
-`Tools & Platforms`
-<br />
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,jupyter&theme=dark" alt="Tools and Platforms" />
-
-<br /><br />
-
-`Also exploring:` `LangChain` · `LangGraph` · `RAG` · `Hugging Face` · `Prompt Engineering` · `NLP`
+**Also Exploring:** `LangChain` · `LangGraph` · `RAG` · `Hugging Face` · `Prompt Engineering` · `NLP`
 
 </div>
 
 ---
 
-## `05 // GitHub & LeetCode Statistics`
+## GitHub & LeetCode Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Gowthamancit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gowthamancit&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Gowthamancit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gowthamancit&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 <br />
 
-<img width="72%" src="https://streak-stats.demolab.com/?user=Gowthamancit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="68%" src="https://streak-stats.demolab.com/?user=Gowthamancit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br />
 
 <a href="https://leetcode.com/u/GOWTHAMAN-23/">
-  <img width="72%" src="https://leetcard.jacoblin.cool/GOWTHAMAN-23?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Card" />
+  <img width="68%" src="https://leetcard.jacoblin.cool/GOWTHAMAN-23?theme=nord&font=IBM%20Plex%20Mono&ext=contest" alt="LeetCode Card" />
 </a>
 
 </div>
 
 ---
 
-## `06 // Achievements & Certifications`
+## Achievements & Certifications
 
-### `Achievements`
-* **Finalist** — MoPR Geo-Intel AI Hackathon, IIT Tirupati
-* **Finalist** — DEFY'26, VIT
-* **Finalist** — AI Innovation Challenge, Thapar University
-* **Semi-Finalist** — SahAI for Shiksha, among the Top 30 teams nationwide, Wadhwani AI
-* **LeetCode:** `800+` problems solved · Peak contest rating: `1852` · `Top 8%` globally
+### Achievements
+- **Finalist** — MoPR Geo-Intel AI Hackathon, *IIT Tirupati*
+- **Finalist** — DEFY'26, *VIT*
+- **Finalist** — AI Innovation Challenge, *Thapar University*
+- **National Semi-Finalist** — SahAI for Shiksha (Top 30 Nationwide), *Wadhwani AI*
+- **LeetCode** — `800+` problems solved · Peak rating `1852` (`Top 8%` globally)
 
-### `Certifications`
-* **Deloitte** — Data Analytics Job Simulation
-* **Cisco Networking Academy** — CCNA: Introduction to Networks
-* **NPTEL** — Introduction to Internet of Things
-* **NPTEL** — Data Analytics with Python
-* **AWS Skill Builder** — IoT Cloud Engineer
-* **Google for Developers** — AI/ML Virtual Internship
+### Certifications
+- **Google for Developers** — AI/ML Virtual Internship
+- **AWS Skill Builder** — IoT Cloud Engineer
+- **Deloitte** — Data Analytics Job Simulation
+- **Cisco Networking Academy** — CCNA: Introduction to Networks
+- **NPTEL** — Data Analytics with Python · Introduction to IoT
 
 ---
 
 <div align="center">
 
-`I'm always interested in connecting with developers, exploring new technologies, and collaborating on meaningful software projects.`
+*Open to collaborating on meaningful software engineering, AI, and Web3 projects.*
 
 <br />
 
-<a href="mailto:gowthamanm012@gmail.com">Email</a> •
-<a href="https://www.linkedin.com/in/gowthaman-m-576b63329/">LinkedIn</a> •
-<a href="https://leetcode.com/u/GOWTHAMAN-23/">LeetCode</a> •
-<a href="https://github.com/Gowthamancit">GitHub</a>
+<a href="https://www.linkedin.com/in/gowthaman-m-576b63329/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/Gowthamancit">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://leetcode.com/u/GOWTHAMAN-23/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=0F172A" alt="LeetCode" />
+</a>
+<a href="mailto:gowthamanm012@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
 
 <br /><br />
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=999999&color=38BDF8&center=true&vCenter=true&width=640&height=42&lines=//+Gowthaman+M+%C2%B7+Full-Stack+%7C+AI%2FML+%7C+Blockchain" alt="Footer Fira Code Bar" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&pause=999999&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=Gowthaman+M+%E2%80%A2+Full-Stack+%7C+AI%2FML+%7C+Blockchain" alt="Footer Bar" />
 </a>
 
 </div>
