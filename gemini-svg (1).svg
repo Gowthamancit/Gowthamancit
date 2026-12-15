@@ -1,0 +1,13 @@
+<svg width="1000" height="70" viewBox="0 0 1000 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#0F2942" />
+      <stop offset="100%" stop-color="#0E4D64" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="70" rx="12" fill="url(#footerBg)" />
+  <text x="500" y="40" text-anchor="middle" fill="#38BDF8" font-family="&#39;Fira Code&#39;, &#39;JetBrains Mono&#39;, monospace" font-size="14">
+    // Built with clean code &amp; curiosity · Gowthaman M
+  </text>
+</svg>
