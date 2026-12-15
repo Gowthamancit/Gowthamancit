@@ -1,31 +1,14 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&text=Gowthaman%20M&fontSize=50&fontAlignY=38&color=0:0F2027,50:203A43,100:2C5364&fontColor=ffffff&desc=Computer%20Science%20Undergraduate%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&text=Gowthaman%20M\&fontSize=50\&fontAlignY=38\&color=0:0F2027,50:203A43,100:2C5364\&fontColor=ffffff\&desc=Computer%20Science%20Undergraduate%20%7C%20Software%20Developer\&descAlignY=60\&descSize=17\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Gowthaman%20M&fontSize=50&fontAlignY=38&color=0:0F2027,50:203A43,100:2C5364&fontColor=ffffff&desc=Computer%20Science%20Undergraduate%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2C9BD6&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Full-Stack+%7C+AI%2FML+%7C+Blockchain;800%2B+LeetCode+problems+solved;Learning%2C+building%2C+and+improving+every+day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=2C9BD6\&center=true\&vCenter=true\&width=650\&lines=Building+software+that+solves+real+problems;Full-Stack+%7C+AI%2FML+%7C+Blockchain;800%2B+LeetCode+problems+solved;Learning%2C+building%2C+and+improving+every+day)" alt="Typing SVG" />
-\</a>
+<a href="https://readme-typing-svg.demolab.com">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2C9BD6&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Full-Stack+%7C+AI%2FML+%7C+Blockchain;800%2B+LeetCode+problems+solved;Learning%2C+building%2C+and+improving+every+day" alt="Typing SVG" /> </a>
 
-\<p>
-&#x20; \<a href="[https://www.linkedin.com/in/gowthaman-m-576b63329/](https://www.linkedin.com/in/gowthaman-m-576b63329/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:gowthamanm012\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/u/GOWTHAMAN-23/](https://leetcode.com/u/GOWTHAMAN-23/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Gowthamancit](https://github.com/Gowthamancit)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p>   <a href="https://www.linkedin.com/in/gowthaman-m-576b63329/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="mailto:gowthamanm012@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />   </a>   <a href="https://leetcode.com/u/GOWTHAMAN-23/">     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />   </a>   <a href="https://github.com/Gowthamancit">     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
 
-\<img src="[https://komarev.com/ghpvc/?username=Gowthamancit&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Gowthamancit\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Gowthamancit&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 
-\</div>
-
----
+</div>
 
 ## About Me
 
