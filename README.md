@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=42&pause=999999&color=F8FAFC&center=true&vCenter=true&width=720&height=68&lines=Gowthaman+M" alt="Gowthaman M" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=44&pause=999999&color=38BDF8&center=true&vCenter=true&width=720&height=66&lines=Gowthaman+M" alt="Gowthaman M" />
 </a>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=16&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&height=34&lines=Computer+Science+Undergrad+%7C+Software+Developer;Full-Stack+%E2%80%A2+Applied+AI%2FML+%E2%80%A2+Blockchain;800%2B+LeetCode+Problems+Solved+%7C+Peak+Rating+1852;Engineering+Practical+Systems+That+Solve+Real+Problems" alt="Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&pause=1100&color=E2E8F0&center=true&vCenter=true&width=720&height=32&lines=Computer+Science+Undergrad+%E2%80%A2+Software+Developer;Full-Stack+%E2%80%A2+Applied+AI%2FML+%E2%80%A2+Blockchain;800%2B+LeetCode+Problems+Solved+%E2%80%A2+Peak+Rating+1852;Engineering+Practical+Systems+That+Solve+Real+Problems" alt="Subtitle" />
 </a>
 
 <br />
@@ -29,11 +29,14 @@
 
 </div>
 
----
+<br />
 
-## About Me
+<!-- SECTION 01: ABOUT ME -->
+<p>
+  <img src="https://img.shields.io/badge/01-ABOUT_ME-0F172A?style=for-the-badge&labelColor=0284C7" alt="About Me" />
+</p>
 
-Computer Science undergraduate at **Chennai Institute of Technology**, focused on engineering reliable software across full-stack systems, applied AI/ML, and decentralized applications—turning complex real-world problems into scalable products.
+> Computer Science undergraduate at **Chennai Institute of Technology**, focused on engineering reliable software across full-stack systems, applied AI/ML, and decentralized applications—turning complex real-world problems into scalable products.
 
 ```yaml
 education:  "B.E. Computer Science — CGPA: 8.10 / 10"
@@ -43,21 +46,29 @@ hackathons: "Finalist in multiple national-level hackathons"
 interests:  ["Software Engineering", "Backend Systems", "Applied AI"]
 ```
 
----
+<br />
 
-## Experience
+<!-- SECTION 02: EXPERIENCE -->
+<p>
+  <img src="https://img.shields.io/badge/02-EXPERIENCE-0F172A?style=for-the-badge&labelColor=0D9488" alt="Experience" />
+</p>
 
-### **Software Engineer Intern** · SmartX Technologies *(Apr 2026 – Jun 2026)*
-- Built cloud **Governance, Risk & Compliance (GRC)** workflows for risk assessment, evidence tracking, and audits.
-- Engineered an **Extractive NLP** recommendation pipeline with human-in-the-loop validation for TPRM questionnaires.
+**Software Engineer Intern** · SmartX Technologies &nbsp;|&nbsp; *Apr 2026 – Jun 2026*  
+`▸` Built cloud **Governance, Risk & Compliance (GRC)** workflows for risk assessment, evidence tracking, and audits.  
+`▸` Engineered an **Extractive NLP** recommendation pipeline with human-in-the-loop validation for TPRM questionnaires.
 
-### **Front-End Developer Intern** · Zero2Site Startup *(May 2025 – Jun 2025)*
-- Developed modular, responsive UI component libraries using **React.js** and **Tailwind CSS**.
-- Improved cross-device compatibility and frontend render performance through component-based architecture.
+<br />
 
----
+**Front-End Developer Intern** · Zero2Site Startup &nbsp;|&nbsp; *May 2025 – Jun 2025*  
+`▸` Developed modular, responsive UI component libraries using **React.js** and **Tailwind CSS**.  
+`▸` Improved cross-device compatibility and frontend render performance through component-based architecture.
 
-## Featured Projects
+<br />
+
+<!-- SECTION 03: FEATURED PROJECTS -->
+<p>
+  <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-0F172A?style=for-the-badge&labelColor=2563EB" alt="Featured Projects" />
+</p>
 
 | Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
@@ -66,9 +77,12 @@ interests:  ["Software Engineering", "Backend Systems", "Applied AI"]
 | **ClaimChain** | Fraud-proof decentralized land registry using smart contracts, wallet auth, and H3 geospatial parcel indexing. | TypeScript · Solidity · Smart Contracts · H3 |
 | **Vanguard Flow** | DeFi supply chain finance platform enabling invoice funding via NFT tokenization and immutable storage. | TypeScript · Solidity · Shardeum · Arweave · NFTs |
 
----
+<br />
 
-## Tech Stack
+<!-- SECTION 04: TECH STACK -->
+<p>
+  <img src="https://img.shields.io/badge/04-TECH_STACK-0F172A?style=for-the-badge&labelColor=7C3AED" alt="Tech Stack" />
+</p>
 
 <div align="center">
 
@@ -91,9 +105,12 @@ interests:  ["Software Engineering", "Backend Systems", "Applied AI"]
 
 </div>
 
----
+<br />
 
-## GitHub & LeetCode Statistics
+<!-- SECTION 05: ANALYTICS -->
+<p>
+  <img src="https://img.shields.io/badge/05-GITHUB_&_LEETCODE_ANALYTICS-0F172A?style=for-the-badge&labelColor=D97706" alt="Analytics" />
+</p>
 
 <div align="center">
 
@@ -112,23 +129,35 @@ interests:  ["Software Engineering", "Backend Systems", "Applied AI"]
 
 </div>
 
----
+<br />
 
-## Achievements & Certifications
+<!-- SECTION 06: ACHIEVEMENTS & CERTIFICATIONS -->
+<p>
+  <img src="https://img.shields.io/badge/06-ACHIEVEMENTS_&_CERTIFICATIONS-0F172A?style=for-the-badge&labelColor=059669" alt="Achievements and Certifications" />
+</p>
 
-### Achievements
-- **Finalist** — MoPR Geo-Intel AI Hackathon, *IIT Tirupati*
-- **Finalist** — DEFY'26, *VIT*
-- **Finalist** — AI Innovation Challenge, *Thapar University*
-- **National Semi-Finalist** — SahAI for Shiksha (Top 30 Nationwide), *Wadhwani AI*
-- **LeetCode** — `800+` problems solved · Peak rating `1852` (`Top 8%` globally)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Honors & Competitive Milestones</strong><br /><br />
+      <code>◆</code> <strong>Finalist</strong> — MoPR Geo-Intel AI, <em>IIT Tirupati</em><br />
+      <code>◆</code> <strong>Finalist</strong> — DEFY'26, <em>VIT</em><br />
+      <code>◆</code> <strong>Finalist</strong> — AI Innovation Challenge, <em>Thapar</em><br />
+      <code>◆</code> <strong>Top 30 National</strong> — SahAI, <em>Wadhwani AI</em><br />
+      <code>◆</code> <strong>LeetCode</strong> — 800+ Solved · Peak 1852 (Top 8%)
+    </td>
+    <td width="50%" valign="top">
+      <strong>Verified Certifications</strong><br /><br />
+      <code>▸</code> <strong>Google for Developers</strong> — AI/ML Internship<br />
+      <code>▸</code> <strong>AWS Skill Builder</strong> — IoT Cloud Engineer<br />
+      <code>▸</code> <strong>Deloitte</strong> — Data Analytics Simulation<br />
+      <code>▸</code> <strong>Cisco</strong> — CCNA: Introduction to Networks<br />
+      <code>▸</code> <strong>NPTEL</strong> — Python Analytics · Intro to IoT
+    </td>
+  </tr>
+</table>
 
-### Certifications
-- **Google for Developers** — AI/ML Virtual Internship
-- **AWS Skill Builder** — IoT Cloud Engineer
-- **Deloitte** — Data Analytics Job Simulation
-- **Cisco Networking Academy** — CCNA: Introduction to Networks
-- **NPTEL** — Data Analytics with Python · Introduction to IoT
+<br />
 
 ---
 
